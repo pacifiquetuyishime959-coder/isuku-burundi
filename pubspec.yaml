@@ -1,0 +1,20 @@
+name: isuku_burundi
+description: Application intelligente de gestion des déchets plastiques, prévention des inondations et protection de la santé communautaire au Burundi (FR/RN, hors-ligne).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
